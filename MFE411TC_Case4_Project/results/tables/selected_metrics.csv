@@ -1,0 +1,6 @@
+model,fault_id,fault_name,fdr_t2,fdr_q,fdr,far,first_alarm_sample,delay_samples,delay_seconds,n_pre_onset,n_fault_region
+DPCA-1,1,"A/C feed ratio, B composition constant (stream 4)",0.9975,0.9975,0.9975,0.018867924528301886,163,3,540,159,800
+DPCA-1,4,Reactor cooling-water inlet temperature,1.0,0.47375,1.0,0.0,161,1,180,159,800
+DPCA-1,5,Condenser cooling-water inlet temperature,0.235,0.99625,0.99875,0.0,162,2,360,159,800
+DPCA-1,6,A feed loss (stream 1),0.99375,1.0,1.0,0.012578616352201259,161,1,180,159,800
+DPCA-1,7,C header pressure loss - reduced availability (stream 4),1.0,0.48125,1.0,0.0,161,1,180,159,800

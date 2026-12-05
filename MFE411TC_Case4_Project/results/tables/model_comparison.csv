@@ -1,0 +1,6 @@
+fault_id,fault_name,fdr_baseline,fdr_improved,fdr_delta,far_baseline,far_improved,delay_baseline,delay_improved,delay_delta
+1,"A/C feed ratio, B composition constant (stream 4)",0.9975,0.9975,0.0,0.00625,0.018867924528301886,3,3,0
+4,Reactor cooling-water inlet temperature,0.99875,1.0,0.0012499999999999734,0.025,0.0,1,1,0
+5,Condenser cooling-water inlet temperature,0.27625,0.99875,0.7225,0.025,0.0,1,2,1
+6,A feed loss (stream 1),1.0,1.0,0.0,0.0,0.012578616352201259,1,1,0
+7,C header pressure loss - reduced availability (stream 4),1.0,1.0,0.0,0.0,0.0,1,1,0

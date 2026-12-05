@@ -1,0 +1,7 @@
+train_file,test_file,identical_rows,train_rows,test_rows
+d00_train.csv,d00_test.csv,0,500,960
+d01_train.csv,d01_test.csv,0,480,960
+d04_train.csv,d04_test.csv,0,480,960
+d05_train.csv,d05_test.csv,0,480,960
+d06_train.csv,d06_test.csv,0,480,960
+d07_train.csv,d07_test.csv,0,480,960

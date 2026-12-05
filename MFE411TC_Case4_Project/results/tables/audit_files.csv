@@ -1,0 +1,13 @@
+file,rows,columns,missing_cells,duplicate_rows,duplicate_fraction,schema_ok
+d00_test.csv,960,52,0,0,0.0,True
+d00_train.csv,500,52,0,0,0.0,True
+d01_test.csv,960,52,0,0,0.0,True
+d01_train.csv,480,52,0,0,0.0,True
+d04_test.csv,960,52,0,0,0.0,True
+d04_train.csv,480,52,0,0,0.0,True
+d05_test.csv,960,52,0,0,0.0,True
+d05_train.csv,480,52,0,0,0.0,True
+d06_test.csv,960,52,0,0,0.0,True
+d06_train.csv,480,52,0,0,0.0,True
+d07_test.csv,960,52,0,0,0.0,True
+d07_train.csv,480,52,0,0,0.0,True

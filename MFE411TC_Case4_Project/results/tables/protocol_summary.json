@@ -1,0 +1,186 @@
+{
+  "research_question": "Under normal-only fitting, a fixed normal-data threshold rule, and a comparable false-alarm budget, can a validation-selected DPCA configuration improve fault-detection stability over the provided static PCA baseline?",
+  "config": {
+    "fault_ids": [
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "fault_onset": 161,
+    "sampling_interval_seconds": 180,
+    "variance_threshold": 0.95,
+    "variance_candidates": [
+      0.95,
+      0.97,
+      0.99,
+      0.999
+    ],
+    "lag_candidates": [
+      0,
+      1
+    ],
+    "selection_far_limit": 0.03,
+    "threshold_quantile": 0.99,
+    "lag_sensitivity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "variance_sensitivity": [
+      0.9,
+      0.95,
+      0.97,
+      0.99,
+      0.999
+    ],
+    "threshold_sensitivity": [
+      0.95,
+      0.99,
+      0.995
+    ],
+    "random_seed": 20261204
+  },
+  "baseline_label": "PCA-95%",
+  "selected_label": "DPCA-1-99.9%",
+  "selected_configuration": {
+    "lag": 1.0,
+    "variance_threshold": 0.999,
+    "n_components": 86.0,
+    "calibration_far": 0.01981230448383733,
+    "mean_validation_fdr": 0.9995824634655532,
+    "min_validation_fdr": 0.9979123173277662,
+    "mean_validation_fdr_t2": 0.8805845511482255,
+    "mean_validation_fdr_q": 0.8258872651356993,
+    "selection_rule": "max validation FDR; then min components; then min lag; calibration FAR <= 0.03"
+  },
+  "baseline": {
+    "model": "PCA",
+    "lags": 0,
+    "variance_threshold": 0.95,
+    "threshold_quantile": 0.99,
+    "n_components": 36,
+    "t2_threshold": 70.8250075035198,
+    "q_threshold": 12.258072476470609,
+    "calibration_far": 0.019791666666666666,
+    "calibration_samples": 960,
+    "training_samples_used": 500
+  },
+  "selected": {
+    "model": "DPCA-1",
+    "lags": 1,
+    "variance_threshold": 0.999,
+    "threshold_quantile": 0.99,
+    "n_components": 86,
+    "t2_threshold": 208.95229075519612,
+    "q_threshold": 0.4200091079975214,
+    "calibration_far": 0.01981230448383733,
+    "calibration_samples": 959,
+    "training_samples_used": 499
+  },
+  "ablation": [
+    {
+      "configuration": "PCA-95%",
+      "model": "PCA",
+      "lag": 0,
+      "variance_threshold": 0.95,
+      "n_components": 36,
+      "calibration_far": 0.019791666666666666,
+      "mean_fdr": 0.8545,
+      "min_fdr": 0.27625,
+      "mean_fdr_t2": 0.7462500000000001,
+      "mean_fdr_q": 0.8405000000000001,
+      "mean_far": 0.01125,
+      "max_far": 0.025,
+      "detected_faults": 5,
+      "mean_delay_samples_detected": 1.4,
+      "max_delay_samples_detected": 3.0
+    },
+    {
+      "configuration": "PCA-99.9%",
+      "model": "PCA",
+      "lag": 0,
+      "variance_threshold": 0.999,
+      "n_components": 44,
+      "calibration_far": 0.020833333333333332,
+      "mean_fdr": 0.9995,
+      "min_fdr": 0.9975,
+      "mean_fdr_t2": 0.8495000000000001,
+      "mean_fdr_q": 0.66425,
+      "mean_far": 0.008749999999999999,
+      "max_far": 0.025,
+      "detected_faults": 5,
+      "mean_delay_samples_detected": 1.4,
+      "max_delay_samples_detected": 3.0
+    },
+    {
+      "configuration": "DPCA-1-95%",
+      "model": "DPCA-1",
+      "lag": 1,
+      "variance_threshold": 0.95,
+      "n_components": 60,
+      "calibration_far": 0.020855057351407715,
+      "mean_fdr": 0.8560000000000001,
+      "min_fdr": 0.2825,
+      "mean_fdr_t2": 0.8502500000000002,
+      "mean_fdr_q": 0.7147499999999999,
+      "mean_far": 0.01509433962264151,
+      "max_far": 0.018867924528301886,
+      "detected_faults": 5,
+      "mean_delay_samples_detected": 1.4,
+      "max_delay_samples_detected": 3.0
+    },
+    {
+      "configuration": "DPCA-1-99.9%",
+      "model": "DPCA-1",
+      "lag": 1,
+      "variance_threshold": 0.999,
+      "n_components": 86,
+      "calibration_far": 0.01981230448383733,
+      "mean_fdr": 0.99925,
+      "min_fdr": 0.9975,
+      "mean_fdr_t2": 0.8452500000000001,
+      "mean_fdr_q": 0.78975,
+      "mean_far": 0.006289308176100629,
+      "max_far": 0.018867924528301886,
+      "detected_faults": 5,
+      "mean_delay_samples_detected": 1.6,
+      "max_delay_samples_detected": 3.0
+    }
+  ],
+  "reproduction_check": {
+    "all_passed": true,
+    "checks": {
+      "n_components_36": true,
+      "t2_threshold_close": true,
+      "q_threshold_close": true,
+      "idv4_far_close": true,
+      "idv4_fdr_close": true,
+      "idv4_delay_one": true
+    },
+    "actual": {
+      "n_components": 36,
+      "t2_threshold": 70.8250075035198,
+      "q_threshold": 12.258072476470609,
+      "calibration_far": 0.019791666666666666,
+      "idv4_far": 0.025,
+      "idv4_fdr": 0.99875,
+      "idv4_delay": 1
+    }
+  },
+  "data_audit": {
+    "feature_rows": 8660,
+    "feature_files": 12,
+    "variables": 52,
+    "label_rows": 8660,
+    "normal_region": 2260,
+    "fault_region": 6400,
+    "duplicate_rows": 0,
+    "identical_train_test_rows": 0,
+    "max_absolute_smd_normal_split": 0.4584450974355897,
+    "variables_with_absolute_smd_over_0_2": 4,
+    "issue_count": 0
+  }
+}
